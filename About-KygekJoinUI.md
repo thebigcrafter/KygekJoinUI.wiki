@@ -1,0 +1,1 @@
+KygekJoinUI is a plugin for PocketMine-MP where it will show an UI for information and guides of the server when players join a server.
