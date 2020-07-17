@@ -1,3 +1,0 @@
-About KygekJoinUI
-Dependencies
-Usage
